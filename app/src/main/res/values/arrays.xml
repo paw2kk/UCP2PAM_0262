@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="jenis_hewan_suggestions">
+        <item>Sapi</item>
+        <item>Kambing</item>
+        <item>Domba</item>
+        <item>Kerbau</item>
+        <item>Ayam</item>
+        <item>Bebek</item>
+    </string-array>
+</resources>

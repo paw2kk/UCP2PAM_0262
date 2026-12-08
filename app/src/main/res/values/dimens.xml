@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Padding & Spacing -->
+    <dimen name="padding_xs">4dp</dimen>
+    <dimen name="padding_sm">8dp</dimen>
+    <dimen name="padding_md">12dp</dimen>
+    <dimen name="padding_lg">16dp</dimen>
+    <dimen name="padding_xl">20dp</dimen>
+    <dimen name="padding_xxl">24dp</dimen>
+    <dimen name="padding_xxxl">28dp</dimen>
+    <dimen name="padding_bottom_fab">88dp</dimen>
+    <dimen name="padding_vertical_detail_row">6dp</dimen>
+    <dimen name="padding_stat_vertical">10dp</dimen>
+    <dimen name="padding_badge_horizontal">10dp</dimen>
+    <dimen name="padding_badge_vertical">6dp</dimen>
+    <dimen name="padding_detail_badge_horizontal">12dp</dimen>
+
+    <!-- Corner Radius & Elevation -->
+    <dimen name="corner_sm">8dp</dimen>
+    <dimen name="corner_md">12dp</dimen>
+    <dimen name="corner_lg">20dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+
+    <!-- Component Sizes -->
+    <dimen name="button_height_lg">50dp</dimen>
+    <dimen name="button_height_md">48dp</dimen>
+    <dimen name="logo_container_size">72dp</dimen>
+    <dimen name="avatar_size">48dp</dimen>
+    <dimen name="empty_illustration_size">64dp</dimen>
+    <dimen name="progress_size">22dp</dimen>
+    <dimen name="progress_stroke">2dp</dimen>
+    <dimen name="spacer_sm">6dp</dimen>
+</resources>
