@@ -1,7 +1,7 @@
 const { DataTypes } = require('sequelize');
 const sequelize = require('../config/database');
 
-const User = sequelize.define('User', {
+const Account = sequelize.define('Account', {
   id: {
     type: DataTypes.UUID,
     defaultValue: DataTypes.UUIDV4,
@@ -16,13 +16,11 @@ const User = sequelize.define('User', {
     type: DataTypes.STRING,
     allowNull: false
   },
-  email: {
+    email: {
     type: DataTypes.STRING,
     allowNull: false,
     unique: true
-  }
-}, {
-  tableName: 'User'
+},
 });
 
-module.exports = User;
+module.exports = Account;
