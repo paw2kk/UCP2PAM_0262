@@ -1,11 +1,11 @@
 const sequelize = require('../config/database');
-const Account = require('./Account.model');
-const Hewan = require('./Hewan.model');
+const Katalog = require('./Katalog.model');
+const User = require('./User.model');
 
 const db = {};
 db.sequelize = sequelize;
-db.Account = Account;
-db.Hewan = Hewan;
+db.User = User;
+db.Katalog = Katalog;
 
 const connectDB = async () => {
   try {
